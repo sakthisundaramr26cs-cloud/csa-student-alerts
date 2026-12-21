@@ -1,0 +1,11 @@
+{
+  "name": "CSA — College Student Alerts",
+  "short_name": "CSA",
+  "description": "A friendly, simple app for college notices, reminders and events.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#172554",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
